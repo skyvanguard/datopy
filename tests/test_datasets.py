@@ -45,7 +45,9 @@ def test_csv_filenames_end_with_csv():
 
 
 def test_categories_are_valid():
-    valid_categories = {"population", "crime", "economy", "geography", "trade", "education"}
+    valid_categories = {
+        "population", "crime", "economy", "geography", "trade", "education", "safety",
+    }
     for name, meta in DATASETS.items():
         assert meta["category"] in valid_categories, (
             f"Dataset '{name}' has invalid category '{meta['category']}'"

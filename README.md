@@ -58,6 +58,8 @@ datopy.search_datasets('economy')
 | `departments_geography` | Geographic reference (area, capital, density) | INE | 2022 | 18 |
 | `exports_by_product` | Exports by product in USD millions | BCP | 2020-2023 | 20 |
 | `education_enrollment` | Student enrollment by level | MEC/INE | 2018-2023 | 24 |
+| `traffic_accidents` | Road traffic deaths and injuries | ANTSV | 2012-2024 | 13 |
+| `population_projection` | Population projection with demographics | UN WPP 2024 | 2000-2050 | 11 |
 
 ## API Reference
 
@@ -80,6 +82,8 @@ Search datasets by keyword in name, description, or category.
 - **World Bank** - [data.worldbank.org](https://data.worldbank.org/country/paraguay)
 - **UNODC** - [dataunodc.un.org](https://dataunodc.un.org/)
 - **MEC** (Ministerio de Educacion y Ciencias) - [mec.gov.py](https://www.mec.gov.py/)
+- **ANTSV** (Agencia Nacional de Transito y Seguridad Vial) - [antsv.gov.py](https://antsv.gov.py/)
+- **UN WPP** (World Population Prospects) - [population.un.org](https://population.un.org/wpp/)
 
 ## Contributing
 

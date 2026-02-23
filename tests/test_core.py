@@ -9,7 +9,7 @@ import datopy
 def test_list_datasets_returns_list():
     result = datopy.list_datasets()
     assert isinstance(result, list)
-    assert len(result) == 10
+    assert len(result) == 12
 
 
 def test_list_datasets_sorted():
